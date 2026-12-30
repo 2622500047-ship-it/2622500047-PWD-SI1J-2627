@@ -6,12 +6,13 @@
   require_once("koneksi.php");
 
   // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
-  $sql = "SELECT * FROM tbl_kontak_2622500038";
+  $sql = "SELECT * FROM tbl_kontak_2622500047";
   $hasil = mysqli_query($koneksi, $sql);
 
   // P11: Memeriksa keberhasilan kueri SELECT.
   if (!$hasil) {
-  die("Kueri SELECT gagal dijalankan.");
+  die("TES ERROR 123:".mysqli_error($koneksi));
+  die("FILE INI TERBUKA")
   }
 
   // P11: Mengambil hasil kueri sebagai larik asosiatif.
